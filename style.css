@@ -1,0 +1,295 @@
+/* 기본 설정 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e7;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* 헤더 */
+header {
+    background-color: #604333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#darkBtn {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+#menuBtn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+}
+
+/* 공통 섹션 */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* 메인 화면 */
+.hero {
+    background-color: #dfd0bb;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+/* 공통 버튼 */
+.btn {
+    display: inline-block;
+    background-color: #604333;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #805c46;
+}
+
+/* 메뉴 소개 */
+.menu-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
+
+.menu-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.menu-icon {
+    font-size: 60px;
+}
+
+/* 브랜드 소개 */
+.about {
+    background-color: #e8ddce;
+}
+
+/* 매장 안내 */
+.store p {
+    margin: 15px 0;
+}
+
+/* 문의하기 페이지 */
+.contact {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .btn {
+    width: 100%;
+}
+
+/* 에러 메시지 */
+.error {
+    color: #c62828;
+    font-size: 14px;
+    min-height: 18px;
+    margin: 5px 0 15px;
+}
+
+/* 모달 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* 푸터 */
+footer {
+    background-color: #604333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 다크모드 */
+body.dark {
+    background-color: #222;
+    color: #eee;
+}
+
+body.dark header,
+body.dark footer {
+    background-color: #151515;
+}
+
+body.dark .hero,
+body.dark .about {
+    background-color: #383838;
+}
+
+body.dark .menu-card,
+body.dark form,
+body.dark .modal-content {
+    background-color: #333;
+}
+
+body.dark input,
+body.dark textarea {
+    background-color: #444;
+    color: white;
+    border-color: #777;
+}
+
+body.dark .error {
+    color: #ff9090;
+}
+
+/* 태블릿 반응형 */
+@media (max-width: 1024px) {
+    nav {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .menu-card {
+        padding: 20px 10px;
+    }
+}
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        order: 4;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-list {
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+}
